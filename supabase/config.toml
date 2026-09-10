@@ -1,0 +1,7 @@
+project_id = "mfodbtlewkesxedkkrau"
+
+[functions.ai-router]
+verify_jwt = false
+
+[functions.study-plan]
+verify_jwt = false

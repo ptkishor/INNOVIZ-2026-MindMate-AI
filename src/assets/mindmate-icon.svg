@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>MindMate Icon</title>
+  <defs>
+    <linearGradient id="mindmateGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#mindmateGradient)" />
+  <path
+    d="M16 45V20h5l11 14 11-14h5v25h-6V30L32 42 22 30v15h-6Z"
+    fill="#ffffff"
+  />
+</svg>
