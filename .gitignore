@@ -25,6 +25,10 @@ dist-ssr
 .env.local
 .env.production
 
+# Bun lockfile (use npm instead for deployment)
+bun.lockb
+bunfig.toml
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
